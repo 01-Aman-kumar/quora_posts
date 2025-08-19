@@ -1,0 +1,13 @@
+h1{
+    color: maroon;
+
+}
+.post{
+    background-color: rgb(148, 0, 25);
+    color: white;
+    padding: 10px 20px;
+    margin: 10px;
+}
+.user{
+    font-style: italic;
+}
